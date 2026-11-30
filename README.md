@@ -49,6 +49,7 @@ role        :  Tech Head @ CoDeC Club  (200+ members)
 research    :  Published — Grenze International Journal of Engg. & Tech.
 achievements:
   - 1st Place — IEEE Smart City Ideathon 2026
+  - Open Source — Merged PRs in Qubes OS, MapLibre, Valhalla
   - ICPC — University Rank #1
   - Smart India Hackathon 2024 — Internal Winner
   - Research Paper Published (IoT & Agricultural Automation)
@@ -159,6 +160,30 @@ Martin is a blazing fast vector tile server written in Rust.
 
 Valhalla is an open source routing engine for OpenStreetMap.
 - **Contribution:** Fixed critical tile argument validation in the `valhalla_add_elevation` tool in **C++**, enabling robust elevation data processing and resolving long-standing validation branch errors. ([PR #6361](https://github.com/valhalla/valhalla/pull/6361) merged)
+
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**[QubesOS / qubes-core-admin](https://github.com/QubesOS/qubes-core-admin)** &nbsp;—&nbsp; `Security-Oriented OS Core`
+
+> `Python` &nbsp;`Linux Virtualization` &nbsp;`Hypervisor Architecture`
+
+Qubes OS is an open-source security-focused operating system using Xen hypervisor compartmentalization.
+- **Contribution:** Enhanced VM dependency management during shutdown by raising `QubesVMInUseError` for dependent GuiVMs while preserving forced shutdown, backed by regression test suites. ([PR #910](https://github.com/QubesOS/qubes-core-admin/pull/910) merged)
+
+  </td>
+  <td width="50%" valign="top">
+
+**[QubesOS / qubes-core-admin-client](https://github.com/QubesOS/qubes-core-admin-client)** &nbsp;—&nbsp; `Qubes Admin CLI Engine`
+
+> `Python` &nbsp;`CLI Architecture` &nbsp;`Dependency Resolution`
+
+Client library and command-line management tools for Qubes OS.
+- **Contribution:** Refined `qvm-shutdown --wait` dependency ordering and error handling; implemented unit test suite covering retry logic across 3-level NetVM dependency chains. ([PR #513](https://github.com/QubesOS/qubes-core-admin-client/pull/513) merged)
+
+  </td>
   </tr>
 </table>
 
