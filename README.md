@@ -137,11 +137,11 @@ Low-latency multiplayer duel platform using a real-time queue. Secure, authorita
   <tr>
     <td colspan="2" valign="top">
 
-**🔪 Array Slicer** &nbsp;—&nbsp; `Native C++17 / Godot 4 Mobile Game Engine`
+**🔪 Array Slicer** &nbsp;—&nbsp; `Native C++17 / Godot 4 Mobile Game Engine` &nbsp;`🚧 In Progress · Releasing Soon`
 
 > `C++17` &nbsp;`Godot 4 (GDExtension)` &nbsp;`Android NDK (arm64-v8a)` &nbsp;`SCons` &nbsp;`GDScript`
 
-High-performance mobile action-math game sustaining **120+ FPS** by pushing core gameplay, deterministic overlap-free grid spawning (0.15s staggered staircase spawns + 15% scaled dead-zones), and zero-allocation object pooling into native C++17 (`ArrayManager`, `SliceBlock`). Features a 1,000-level campaign Finite State Machine across 5 computational modes, 5-HP boss encounters, procedural Endless mode with live rule hot-swapping, encrypted `SaveManager` persistence, and custom `Engine.time_scale` hit-stop physics.
+High-performance mobile action-math game **currently in progress (releasing soon)**, sustaining **120+ FPS** by pushing core gameplay, deterministic overlap-free grid spawning (0.15s staggered staircase spawns + 15% scaled dead-zones), and zero-allocation object pooling into native C++17 (`ArrayManager`, `SliceBlock`). Features a 1,000-level campaign Finite State Machine across 5 computational modes, 5-HP boss encounters, procedural Endless mode with live rule hot-swapping, encrypted `SaveManager` persistence, and custom `Engine.time_scale` hit-stop physics.
 
   </td>
   </tr>
